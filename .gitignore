@@ -1,0 +1,37 @@
+# Model files
+*.h5
+*.pkl
+*.joblib
+
+# Data files
+data/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Images and plots
+*.png
+*.jpg
+*.jpeg
+!example_*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
